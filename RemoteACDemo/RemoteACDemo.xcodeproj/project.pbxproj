@@ -1,0 +1,426 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000101 /* ACModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000201 /* ACModels.swift */; };
+		000000000000000000000102 /* ACControllerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000202 /* ACControllerProtocol.swift */; };
+		000000000000000000000103 /* MockACController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000203 /* MockACController.swift */; };
+		000000000000000000000104 /* DaikinLANController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000204 /* DaikinLANController.swift */; };
+		000000000000000000000105 /* GenericHTTPController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000205 /* GenericHTTPController.swift */; };
+		000000000000000000000106 /* UnsupportedACController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000206 /* UnsupportedACController.swift */; };
+		000000000000000000000107 /* ACCommandRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000207 /* ACCommandRouter.swift */; };
+		000000000000000000000108 /* HomeKitDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000208 /* HomeKitDiscoveryService.swift */; };
+		000000000000000000000109 /* RemoteACDemoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000209 /* RemoteACDemoViewModel.swift */; };
+		000000000000000000000110 /* RemoteACDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000210 /* RemoteACDemoApp.swift */; };
+		000000000000000000000111 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000211 /* ContentView.swift */; };
+		000000000000000000000112 /* AddDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000212 /* AddDeviceView.swift */; };
+		000000000000000000000113 /* ControlPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000213 /* ControlPanelView.swift */; };
+		000000000000000000000114 /* LogPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000214 /* LogPanelView.swift */; };
+		000000000000000000000115 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000215 /* Assets.xcassets */; };
+		000000000000000000000116 /* LocalNetworkScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000217 /* LocalNetworkScanner.swift */; };
+		000000000000000000000117 /* ScanDevicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000218 /* ScanDevicesView.swift */; };
+		000000000000000000000118 /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000219 /* AppLogger.swift */; };
+		000000000000000000000119 /* DeveloperLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000220 /* DeveloperLogView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* RemoteACDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RemoteACDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000201 /* ACModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACModels.swift; sourceTree = "<group>"; };
+		000000000000000000000202 /* ACControllerProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACControllerProtocol.swift; sourceTree = "<group>"; };
+		000000000000000000000203 /* MockACController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockACController.swift; sourceTree = "<group>"; };
+		000000000000000000000204 /* DaikinLANController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaikinLANController.swift; sourceTree = "<group>"; };
+		000000000000000000000205 /* GenericHTTPController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenericHTTPController.swift; sourceTree = "<group>"; };
+		000000000000000000000206 /* UnsupportedACController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnsupportedACController.swift; sourceTree = "<group>"; };
+		000000000000000000000207 /* ACCommandRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACCommandRouter.swift; sourceTree = "<group>"; };
+		000000000000000000000208 /* HomeKitDiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeKitDiscoveryService.swift; sourceTree = "<group>"; };
+		000000000000000000000209 /* RemoteACDemoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteACDemoViewModel.swift; sourceTree = "<group>"; };
+		000000000000000000000210 /* RemoteACDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteACDemoApp.swift; sourceTree = "<group>"; };
+		000000000000000000000211 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000212 /* AddDeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDeviceView.swift; sourceTree = "<group>"; };
+		000000000000000000000213 /* ControlPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanelView.swift; sourceTree = "<group>"; };
+		000000000000000000000214 /* LogPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogPanelView.swift; sourceTree = "<group>"; };
+		000000000000000000000215 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000216 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000217 /* LocalNetworkScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalNetworkScanner.swift; sourceTree = "<group>"; };
+		000000000000000000000218 /* ScanDevicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanDevicesView.swift; sourceTree = "<group>"; };
+		000000000000000000000219 /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLogger.swift; sourceTree = "<group>"; };
+		000000000000000000000220 /* DeveloperLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeveloperLogView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000301 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000401 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000402 /* RemoteACDemo */,
+				000000000000000000000403 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000402 /* RemoteACDemo */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000210 /* RemoteACDemoApp.swift */,
+				000000000000000000000216 /* Info.plist */,
+				000000000000000000000404 /* Models */,
+				000000000000000000000405 /* Controllers */,
+				000000000000000000000406 /* ViewModels */,
+				000000000000000000000407 /* Views */,
+				000000000000000000000215 /* Assets.xcassets */,
+			);
+			path = RemoteACDemo;
+			sourceTree = "<group>";
+		};
+		000000000000000000000403 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* RemoteACDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000404 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000201 /* ACModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		000000000000000000000405 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000202 /* ACControllerProtocol.swift */,
+				000000000000000000000203 /* MockACController.swift */,
+				000000000000000000000204 /* DaikinLANController.swift */,
+				000000000000000000000205 /* GenericHTTPController.swift */,
+				000000000000000000000206 /* UnsupportedACController.swift */,
+				000000000000000000000207 /* ACCommandRouter.swift */,
+				000000000000000000000208 /* HomeKitDiscoveryService.swift */,
+				000000000000000000000217 /* LocalNetworkScanner.swift */,
+				000000000000000000000219 /* AppLogger.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		000000000000000000000406 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000209 /* RemoteACDemoViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		000000000000000000000407 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000211 /* ContentView.swift */,
+				000000000000000000000212 /* AddDeviceView.swift */,
+				000000000000000000000218 /* ScanDevicesView.swift */,
+				000000000000000000000213 /* ControlPanelView.swift */,
+				000000000000000000000214 /* LogPanelView.swift */,
+				000000000000000000000220 /* DeveloperLogView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000501 /* RemoteACDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000701 /* Build configuration list for PBXNativeTarget "RemoteACDemo" */;
+			buildPhases = (
+				000000000000000000000601 /* Sources */,
+				000000000000000000000301 /* Frameworks */,
+				000000000000000000000602 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RemoteACDemo;
+			productName = RemoteACDemo;
+			productReference = 000000000000000000000001 /* RemoteACDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000901 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					000000000000000000000501 = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000700 /* Build configuration list for PBXProject "RemoteACDemo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh-Hans,
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000401;
+			productRefGroup = 000000000000000000000403 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000501 /* RemoteACDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000602 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000115 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000601 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000101 /* ACModels.swift in Sources */,
+				000000000000000000000102 /* ACControllerProtocol.swift in Sources */,
+				000000000000000000000103 /* MockACController.swift in Sources */,
+				000000000000000000000104 /* DaikinLANController.swift in Sources */,
+				000000000000000000000105 /* GenericHTTPController.swift in Sources */,
+				000000000000000000000106 /* UnsupportedACController.swift in Sources */,
+				000000000000000000000107 /* ACCommandRouter.swift in Sources */,
+				000000000000000000000108 /* HomeKitDiscoveryService.swift in Sources */,
+				000000000000000000000116 /* LocalNetworkScanner.swift in Sources */,
+				000000000000000000000109 /* RemoteACDemoViewModel.swift in Sources */,
+				000000000000000000000110 /* RemoteACDemoApp.swift in Sources */,
+				000000000000000000000111 /* ContentView.swift in Sources */,
+				000000000000000000000112 /* AddDeviceView.swift in Sources */,
+				000000000000000000000117 /* ScanDevicesView.swift in Sources */,
+				000000000000000000000113 /* ControlPanelView.swift in Sources */,
+				000000000000000000000114 /* LogPanelView.swift in Sources */,
+				000000000000000000000118 /* AppLogger.swift in Sources */,
+				000000000000000000000119 /* DeveloperLogView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000801 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000802 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000803 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RemoteACDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RemoteACDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RemoteACDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RemoteACDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000700 /* Build configuration list for PBXProject "RemoteACDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000801 /* Debug */,
+				000000000000000000000802 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000701 /* Build configuration list for PBXNativeTarget "RemoteACDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000803 /* Debug */,
+				000000000000000000000804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000901 /* Project object */;
+}
